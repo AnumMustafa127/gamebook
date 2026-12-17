@@ -1,0 +1,63 @@
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 900;
+  background-color: rgba(51, 38, 29, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.lightbox-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 760px;
+  background-color: var(--color-soft-cream);
+  border: 1px solid var(--color-gold);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--color-gold-soft);
+  background-color: var(--color-soft-cream);
+  color: var(--color-wood);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-close:hover {
+  background-color: var(--color-terracotta);
+  color: var(--color-soft-cream);
+}
+
+.lightbox-media {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: var(--color-cream);
+}
+
+.lightbox-img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.lightbox-caption {
+  margin: 0.9rem 0 0;
+  font-weight: 600;
+  color: var(--color-wood);
+  text-align: center;
+}

@@ -1,0 +1,248 @@
+.hero-section {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (min-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1.05fr 1fr;
+    gap: 3rem;
+  }
+}
+
+.hero-desc {
+  font-size: 1.12rem;
+  color: var(--color-ink-muted);
+  max-width: 54ch;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.meta-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background-color: var(--color-soft-cream);
+  border: 1px solid var(--color-gold-soft);
+  font-size: 0.92rem;
+  color: var(--color-wood);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.hero-visual {
+  background-color: var(--color-soft-cream);
+  border: 1px solid var(--color-gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 1rem;
+  box-shadow: var(--shadow-card);
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: var(--radius-md);
+}
+
+/* Four games grid */
+.games-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.game-overview-card {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-overview-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-overview-card:hover {
+    transform: none;
+  }
+}
+
+.game-card-board {
+  margin-bottom: 1rem;
+}
+
+.game-overview-card h3 {
+  margin-bottom: 0.35rem;
+}
+
+.game-card-meta {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-terracotta);
+  margin-bottom: 0.65rem;
+}
+
+.game-card-summary {
+  color: var(--color-ink-muted);
+  flex-grow: 1;
+}
+
+.game-card-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* How it works */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+.step-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+.step-card p {
+  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+.step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.step-num {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-gold);
+}
+
+/* What's in the box & Features */
+.box-features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .box-features-grid {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 3rem;
+  }
+}
+
+.box-checklist {
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.box-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.check-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  border-radius: 50%;
+  background-color: var(--color-terracotta);
+  color: var(--color-soft-cream);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.specs-box {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-gold-soft);
+}
+
+.specs-box p {
+  margin-bottom: 0.35rem;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.feature-row {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--color-gold-soft);
+}
+
+.feature-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.feature-row h3 {
+  font-size: 1.22rem;
+  margin-bottom: 0.3rem;
+}
+
+.feature-row p {
+  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+/* CTA Band */
+.cta-band-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.cta-band-inner h2 {
+  margin-bottom: 0.35rem;
+}
+
+.cta-band-inner p {
+  margin: 0;
+  color: var(--color-ink-muted);
+}
+
+.cta-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}

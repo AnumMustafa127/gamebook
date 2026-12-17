@@ -1,0 +1,77 @@
+export const gamesContent = [
+  {
+    id: 'chess',
+    name: 'Chess',
+    players: '2 players',
+    board: 'Chess board page',
+    pieces: 'Full set of chess pieces',
+    setup: [
+      'Open the book to the Chess board page.',
+      'Place the board so each player has a light square at their right-hand corner.',
+      'Arrange the rooks, knights, bishops, queen, king, and pawns in standard starting positions.',
+    ],
+    howToPlay: [
+      'White moves first, then players alternate turns moving one piece per turn.',
+      'Each piece moves according to standard chess rules.',
+      'For castling, en passant, and draw rules, refer to a standard chess guide.',
+    ],
+    goal: 'Checkmate your opponent’s king so it is under attack with no legal escape.',
+  },
+  {
+    id: 'draughts',
+    name: 'Draughts (Checkers)',
+    players: '2 players',
+    board: 'Chess board page',
+    pieces: 'All 24 Nine Men’s Morris pieces (12 per colour)',
+    setup: [
+      'Open the book to the Chess board page.',
+      'Take all 24 Nine Men’s Morris pieces (12 per colour).',
+      'Each player places their 12 pieces on the dark squares of their three nearest rows.',
+    ],
+    howToPlay: [
+      'Players take turns moving one piece diagonally forward to an adjacent empty dark square.',
+      'Capture an opponent’s piece by jumping diagonally over it to an empty dark square beyond. Multiple jumps in one turn are allowed, and captures are compulsory.',
+      'A piece reaching the far row becomes a king, which moves and captures diagonally forwards and backwards one square.',
+      'Crowning rule for this product: with exactly 24 pieces there is no spare, so stack the king on a captured piece; if none has been captured yet, the piece stays uncrowned until you capture one.',
+    ],
+    goal: 'Capture all of your opponent’s pieces or block them so they have no legal move.',
+  },
+  {
+    id: 'morris',
+    name: 'Nine Men’s Morris',
+    players: '2 players',
+    board: 'Nine Men’s Morris board page',
+    pieces: '18 Morris pieces (9 per colour; 6 remain spare)',
+    setup: [
+      'Open the book to the Nine Men’s Morris board page.',
+      'Each player takes 9 pieces of one colour (leaving 3 pieces per colour spare in the drawer).',
+      'The board starts empty.',
+    ],
+    howToPlay: [
+      'Placing phase: Players take turns placing one piece at a time on any empty intersection until all 18 pieces are placed.',
+      'Moving phase: Players take turns sliding one of their pieces along a line to an adjacent empty intersection.',
+      'Mills: Forming a row of three pieces along a line lets you remove one opponent piece that is not part of a mill (unless all opponent pieces are in mills).',
+      'Flying: When a player is reduced to three pieces, their pieces may jump ("fly") to any empty intersection on the board.',
+    ],
+    goal: 'Reduce your opponent to two pieces or block all of their pieces from moving.',
+  },
+  {
+    id: 'ludo',
+    name: 'Ludo',
+    players: '2–4 players',
+    board: 'Ludo board page',
+    pieces: 'Ludo tokens (4 per player) and 1 die',
+    setup: [
+      'Open the book to the Ludo board page.',
+      'Each player chooses a colour and places their four tokens in their matching home yard.',
+    ],
+    howToPlay: [
+      'Roll a 6 to bring a token out of your home yard onto your starting square.',
+      'Move tokens clockwise around the track according to the die roll.',
+      'Rolling a 6 grants another turn.',
+      'Landing on an opponent’s token sends it back to its home yard.',
+      'Players should agree on house rules before starting, such as whether an exact roll is required to finish.',
+    ],
+    goal: 'Be the first player to bring all four of your tokens into the centre.',
+  },
+];

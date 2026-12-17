@@ -1,0 +1,78 @@
+.one-set-card {
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.one-set-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.mode-toggle {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  background-color: var(--color-cream);
+  padding: 0.35rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-gold-soft);
+}
+
+.toggle-btn {
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.toggle-btn:hover {
+  background-color: var(--color-beige);
+}
+
+.toggle-btn.active {
+  background-color: var(--color-wood);
+  color: var(--color-soft-cream);
+}
+
+.piece-counter {
+  font-size: 0.96rem;
+  color: var(--color-ink-muted);
+}
+
+.piece-counter strong {
+  color: var(--color-wood);
+}
+
+.one-set-svg-wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.one-set-svg {
+  width: 100%;
+  height: auto;
+  max-height: 390px;
+}
+
+.svg-board-label {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 700;
+  fill: var(--color-wood);
+}
+
+.svg-sub-label {
+  font-family: var(--font-body);
+  font-size: 12px;
+  fill: var(--color-ink-muted);
+}
